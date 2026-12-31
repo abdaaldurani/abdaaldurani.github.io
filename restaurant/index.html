@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashgrove Table — Wood-fired seasonal kitchen</title>
+<meta name="description" content="Ashgrove Table is a wood-fired seasonal kitchen. Browse the menu, see our hours and reserve a table.">
+<meta name="theme-color" content="#14100d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9622b'/%3E%3Cpath d='M16 5c1 5 6 7 6 13a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 2 2 3 1-3 1-6 1-10z' fill='%2314100d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Ashgrove Table, home">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c1 6 7 8 7 15a7 7 0 0 1-14 0c0-3 2-5 3.500-7 1 2 2 3 2.500 3.500C15.500 11 16 7 16 3z" fill="currentColor"/></svg>
+      <span>Ashgrove <em>Table</em></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Hours &amp; location</a>
+      <a class="btn btn-sm" href="#reserve">Reserve a table</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <img class="hero-img" src="assets/hero.jpg" alt="The warm, candle-lit dining room at Ashgrove Table" fetchpriority="high" width="1800" height="1200">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Wood-fired seasonal kitchen · Est. 2016</p>
+      <h1>Fire, salt <br>&amp; the <em>seasons.</em></h1>
+      <p class="lead">Honest cooking over live oak and ash, built around what our farm neighbours bring to the back door each morning.</p>
+      <div class="cta-row">
+        <a class="btn" href="#reserve">Reserve a table</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+    </div>
+    <div class="wrap hero-strip" aria-label="Opening hours summary">
+      <div><span>Tue – Thu</span> 5 – 10 pm</div>
+      <div><span>Fri – Sat</span> 5 – 11 pm</div>
+      <div><span>Sunday</span> Brunch 10 am – 3 pm</div>
+      <div class="hide-sm"><span>Monday</span> Closed</div>
+    </div>
+  </section>
+
+  <section class="section story" id="story">
+    <div class="wrap split">
+      <figure class="story-fig">
+        <img src="assets/chef.jpg" alt="Chef preparing fresh herbs on a cutting board" loading="lazy" width="900" height="1200">
+        <figcaption>Fresh herbs, chopped to order.</figcaption>
+      </figure>
+      <div class="story-copy">
+        <p class="eyebrow">Our story</p>
+        <h2>Cooked slowly, <em>served simply.</em></h2>
+        <p>Ashgrove Table began as a single hearth and a handful of stools. Ten years on, the fire is still the heart of the room. Chef Elena Marsh builds each menu around the week’s harvest from within 60 miles, then lets the oven do the talking.</p>
+        <p>Come for a long Friday dinner, a quiet glass of wine at the bar, or Sunday brunch with the whole family. Everyone gets a seat by the fire.</p>
+        <ul class="facts">
+          <li><strong>60 mi</strong><span>farm &amp; fishery radius</span></li>
+          <li><strong>12</strong><span>local growers</span></li>
+          <li><strong>100%</strong><span>cooked over live fire</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section menu" id="menu">
+    <div class="wrap">
+      <header class="section-head center">
+        <p class="eyebrow">The menu</p>
+        <h2>Tonight, from the fire</h2>
+        <p class="muted">Menu changes with the market. Please tell us about any allergies and we’ll look after you.</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button role="tab" id="t-starters" aria-controls="p-starters" aria-selected="true">Starters</button>
+        <button role="tab" id="t-fire" aria-controls="p-fire" aria-selected="false" tabindex="-1">From the fire</button>
+        <button role="tab" id="t-pizza" aria-controls="p-pizza" aria-selected="false" tabindex="-1">Pizza &amp; pasta</button>
+        <button role="tab" id="t-sweet" aria-controls="p-sweet" aria-selected="false" tabindex="-1">Sweets</button>
+      </div>
+
+      <div class="panels">
+        <div class="panel" id="p-starters" role="tabpanel" aria-labelledby="t-starters">
+          <h3 class="panel-title">Starters</h3>
+          <ul class="dishes">
+            <li><div class="d-top"><h4>Charred flatbread</h4><span class="dots"></span><span class="price">9</span></div><p>Whipped feta, hot honey, thyme, sea salt.</p></li>
+            <li><div class="d-top"><h4>Ember-roasted beets</h4><span class="dots"></span><span class="price">13</span></div><p>Goat curd, candied walnuts, orange, wild greens. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Grilled sweet corn</h4><span class="dots"></span><span class="price">12</span></div><p>Smoked chilli butter, lime, aged cheddar. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Harvest salad</h4><span class="dots"></span><span class="price">14</span></div><p>Shaved fennel, red onion, pickled apple, cider vinaigrette. <span class="tag">VG</span></p></li>
+            <li><div class="d-top"><h4>Smoked trout crostini</h4><span class="dots"></span><span class="price">15</span></div><p>Dill crème fraîche, capers, rye toast.</p></li>
+          </ul>
+        </div>
+
+        <div class="panel" id="p-fire" role="tabpanel" aria-labelledby="t-fire">
+          <h3 class="panel-title">From the fire</h3>
+          <ul class="dishes">
+            <li><div class="d-top"><h4>Hickory-smoked short rib</h4><span class="dots"></span><span class="price">34</span></div><p>Slow-braised 12 hours, burnt-onion jus, charred green beans.</p></li>
+            <li><div class="d-top"><h4>Whole roasted sea bream</h4><span class="dots"></span><span class="price">38</span></div><p>Lemon, capers, parsley salsa verde, crisp potatoes.</p></li>
+            <li><div class="d-top"><h4>Heritage chicken</h4><span class="dots"></span><span class="price">29</span></div><p>Half bird, brined and wood-roasted, pan sauce, seasonal greens.</p></li>
+            <li><div class="d-top"><h4>Cauliflower steak</h4><span class="dots"></span><span class="price">24</span></div><p>Romesco, almonds, preserved lemon. <span class="tag">VG</span></p></li>
+            <li><div class="d-top"><h4>Sharing board for two</h4><span class="dots"></span><span class="price">72</span></div><p>Chef’s selection of fire-cooked meats, sides and sauces.</p></li>
+          </ul>
+        </div>
+
+        <div class="panel" id="p-pizza" role="tabpanel" aria-labelledby="t-pizza">
+          <h3 class="panel-title">Pizza &amp; pasta</h3>
+          <ul class="dishes">
+            <li><div class="d-top"><h4>Margherita</h4><span class="dots"></span><span class="price">17</span></div><p>San Marzano tomato, mozzarella, basil, olive oil. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Roast mushroom &amp; thyme</h4><span class="dots"></span><span class="price">19</span></div><p>Taleggio, garlic cream, wild mushrooms. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Spicy salami</h4><span class="dots"></span><span class="price">20</span></div><p>Tomato, mozzarella, chilli, hot honey.</p></li>
+            <li><div class="d-top"><h4>Hand-cut pappardelle</h4><span class="dots"></span><span class="price">22</span></div><p>Slow-cooked lamb ragù, rosemary, pecorino.</p></li>
+            <li><div class="d-top"><h4>Wild garlic gnocchi</h4><span class="dots"></span><span class="price">21</span></div><p>Brown butter, peas, lemon, toasted breadcrumbs. <span class="tag">V</span></p></li>
+          </ul>
+        </div>
+
+        <div class="panel" id="p-sweet" role="tabpanel" aria-labelledby="t-sweet">
+          <h3 class="panel-title">Sweets</h3>
+          <ul class="dishes">
+            <li><div class="d-top"><h4>Burnt honey cheesecake</h4><span class="dots"></span><span class="price">11</span></div><p>Roasted figs, almond crumble.</p></li>
+            <li><div class="d-top"><h4>Dark chocolate pot</h4><span class="dots"></span><span class="price">10</span></div><p>Sea salt, olive oil, shortbread. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Baked apple</h4><span class="dots"></span><span class="price">10</span></div><p>Cinnamon oat crumb, vanilla ice cream. <span class="tag">V</span></p></li>
+            <li><div class="d-top"><h4>Affogato</h4><span class="dots"></span><span class="price">8</span></div><p>Vanilla gelato, hot espresso. Add amaretto +4. <span class="tag">V</span></p></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legend"><span class="tag">V</span> vegetarian &nbsp; <span class="tag">VG</span> vegan &nbsp; Prices in USD. Sample menu for demonstration.</p>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Gallery</p>
+        <h2>A look inside</h2>
+      </header>
+      <ul class="grid">
+        <li class="g-a"><button data-full="assets/dining-room.jpg" data-alt="Dining room with wooden tables and pendant lights"><img src="assets/dining-room.jpg" alt="Dining room with wooden tables and pendant lights" loading="lazy" width="1400" height="933"></button></li>
+        <li><button data-full="assets/pizza.jpg" data-alt="Wood-fired pizza on a board"><img src="assets/pizza.jpg" alt="Wood-fired pizza on a board" loading="lazy" width="900" height="1350"></button></li>
+        <li><button data-full="assets/plated.jpg" data-alt="Plated seasonal dish on a set table"><img src="assets/plated.jpg" alt="Plated seasonal dish on a set table" loading="lazy" width="900" height="600"></button></li>
+        <li><button data-full="assets/salad.jpg" data-alt="Harvest salad with orange juice"><img src="assets/salad.jpg" alt="Harvest salad with orange juice" loading="lazy" width="900" height="1350"></button></li>
+        <li class="g-b"><button data-full="assets/terrace.jpg" data-alt="Terrace seating overlooking the water"><img src="assets/terrace.jpg" alt="Terrace seating overlooking the water" loading="lazy" width="1400" height="933"></button></li>
+        <li><button data-full="assets/ribs.jpg" data-alt="Smoked ribs with sides on a wooden board"><img src="assets/ribs.jpg" alt="Smoked ribs with sides on a wooden board" loading="lazy" width="900" height="600"></button></li>
+        <li><button data-full="assets/starters.jpg" data-alt="Grilled starters with dip and bread"><img src="assets/starters.jpg" alt="Grilled starters with dip and bread" loading="lazy" width="900" height="600"></button></li>
+      </ul>
+    </div>
+    <dialog id="lightbox" aria-label="Image viewer">
+      <form method="dialog"><button class="close" aria-label="Close image">&times;</button></form>
+      <img alt="">
+    </dialog>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="eyebrow">Hours &amp; location</p>
+        <h2>Find us by the old mill</h2>
+        <address>
+          48 Millrace Lane<br>Ashgrove, ST 00000<br>
+          <a href="tel:+15550100148">(555) 010-0148</a><br>
+          <a href="mailto:hello@ashgrovetable.example">hello@ashgrovetable.example</a>
+        </address>
+        <table class="hours">
+          <caption class="sr">Opening hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday – Thursday</th><td>5:00 – 10:00 pm</td></tr>
+            <tr><th scope="row">Friday – Saturday</th><td>5:00 – 11:00 pm</td></tr>
+            <tr><th scope="row">Sunday</th><td>Brunch 10:00 am – 3:00 pm</td></tr>
+          </tbody>
+        </table>
+        <p class="muted small">Free parking behind the building. Step-free entrance on Millrace Lane.</p>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=48+Millrace+Lane" target="_blank" rel="noopener">Get directions<span class="sr"> (opens in a new tab)</span></a>
+      </div>
+      <!-- Swap this illustrated map for a Google Maps / OpenStreetMap iframe embed on a real client site -->
+      <div class="map" role="img" aria-label="Illustrated map showing Ashgrove Table at the corner of Millrace Lane and Mill Street, near the river">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="460" fill="#1d1712"/>
+          <path d="M-20 360 C120 300 200 400 330 340 S520 250 640 300 L640 470 L-20 470z" fill="#1c2a2c"/>
+          <g stroke="#3a2f26" stroke-width="14" fill="none" stroke-linecap="round"><path d="M0 120 H600"/><path d="M0 250 H600"/><path d="M130 0 V460"/><path d="M360 0 V330"/><path d="M480 0 V240"/></g>
+          <g stroke="#2a211a" stroke-width="3" fill="none" stroke-dasharray="10 10"><path d="M0 120 H600"/><path d="M0 250 H600"/><path d="M130 0 V460"/><path d="M360 0 V330"/></g>
+          <g fill="#241c16"><rect x="150" y="30" width="90" height="70" rx="6"/><rect x="260" y="30" width="80" height="70" rx="6"/><rect x="150" y="140" width="80" height="90" rx="6"/><rect x="250" y="140" width="90" height="90" rx="6"/><rect x="380" y="30" width="80" height="70" rx="6"/><rect x="380" y="140" width="80" height="90" rx="6"/><rect x="500" y="140" width="80" height="90" rx="6"/><rect x="20" y="140" width="90" height="90" rx="6"/><rect x="20" y="30" width="90" height="70" rx="6"/></g>
+          <g font-family="DM Sans, sans-serif" font-size="13" fill="#8c7b6a"><text x="140" y="114" >MILL STREET</text><text x="20" y="244">MILLRACE LANE</text><text x="440" y="400" fill="#5c7b80">ASH RIVER</text></g>
+          <g transform="translate(300 250)"><circle r="34" fill="#d9622b" opacity=".18"/><circle r="18" fill="#d9622b"/><path d="M0-9c.6 3.500 4 4.500 4 8.500a4 4 0 0 1-8 0c0-2 1.200-3 2-4 .6 1.200 1.200 1.800 1.500 2C-.3 0 0-5 0-9z" fill="#14100d" transform="translate(0 1)"/></g>
+        </svg>
+        <div class="map-label">Ashgrove Table</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reserve" id="reserve">
+    <div class="wrap reserve-grid">
+      <div class="reserve-copy">
+        <p class="eyebrow">Reservations</p>
+        <h2>Save your seat <em>by the fire</em></h2>
+        <p>Tell us when you’d like to come and we’ll confirm within a few hours. Parties of 8 or more, or private dining? Call us on <a href="tel:+15550100148">(555) 010-0148</a>.</p>
+        <ul class="ticks">
+          <li>Instant email confirmation</li>
+          <li>Free changes up to 24 hours before</li>
+          <li>Dietary needs? Add a note and we’ll plan ahead</li>
+        </ul>
+      </div>
+      <!-- FORM ENDPOINT: replace the action below with your Formspree/Netlify Forms URL, e.g. https://formspree.io/f/yourFormId (or add the attribute data-netlify="true" on Netlify). -->
+      <form class="form" action="https://formspree.io/f/your-form-id" method="POST" id="reserve-form">
+        <div class="row">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        </div>
+        <div class="row three">
+          <label>Date<input type="date" name="date" required></label>
+          <label>Time
+            <select name="time" required>
+              <option value="">Select</option>
+              <option>5:00 pm</option><option>5:30 pm</option><option>6:00 pm</option><option>6:30 pm</option><option>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option><option>9:00 pm</option>
+            </select>
+          </label>
+          <label>Guests
+            <select name="guests" required>
+              <option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option>
+            </select>
+          </label>
+        </div>
+        <label><span>Notes <span class="muted">(optional)</span></span><textarea name="notes" rows="3" placeholder="Allergies, celebrations, high chair…"></textarea></label>
+        <button class="btn btn-lg" type="submit">Request reservation</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <a class="brand" href="#top"><span>Ashgrove <em>Table</em></span></a>
+    <p>48 Millrace Lane, Ashgrove · <a href="tel:+15550100148">(555) 010-0148</a></p>
+    <p class="small"><a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">Gift cards</a></p>
+  </div>
+  <div class="wrap demo-note">Demo website for a fictional restaurant, designed by <a href="/">Durani AI</a>. Photos via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
